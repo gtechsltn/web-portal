@@ -1,0 +1,27 @@
+@import url("tailwindcss/base");
+@import url("tailwindcss/components");
+@import url("tailwindcss/utilities");
+@import url("loading.css");
+@import url("@eonasdan/tempus-dominus/dist/css/tempus-dominus.css");
+@import url("ember-power-select/vendor/ember-power-select.css");
+@import url("@triptyk/ember-input-validation/dist/app.css");
+
+h1 {
+  @apply text-3xl font-medium;
+}
+
+h2 {
+  @apply text-primary text-4xl font-bold;
+}
+
+h3 {
+  @apply text-base;
+}
+
+h4 {
+  @apply text-lg mb-4 font-bold pb-4 border-b;
+}
+
+.alert-danger {
+  @apply alert-error;
+}

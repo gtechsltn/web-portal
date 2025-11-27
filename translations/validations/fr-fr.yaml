@@ -1,0 +1,34 @@
+last_name:
+  required: "Le nom est requis"
+first_name:
+  required: "Le prénom est requis"
+email:
+  required: "L'email est requis"
+  format: "Le format de l'email n'est pas correct"
+phone:
+  required: "Le téléphone est requis"
+password:
+  required: "Le mot de passe est requis"
+status:
+  required: "Le statut est requis"
+birth_date:
+  required: "La date de naissance est requise"
+category:
+  required: "La catégorie est requise"
+period:
+  required: "La période est requise"
+time:
+  required: "L'heure est requise"
+gift:
+  required: "Le don est requis"
+cv:
+  required: "Le CV est requis"
+confirm_password:
+  required: "La confirmation est requise"
+  not_matching: "Les mots de passe ne correspondent pas"
+iban:
+  required: "L'IBAN est requis"
+  no_tiny_letter: "Un IBAN ne peut pas contenir de lettres minuscules"
+  only_alpha_numeric: "Un IBAN ne peut contenir que des charactères alpha numériques"
+  no_space: "Un IBAN ne peut pas contenir d'espaces"
+  not_valid: "Ce n'est pas un IBAN valide"
